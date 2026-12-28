@@ -1,0 +1,52 @@
+/* Camera-to-text review uses the same paper, ink and touch targets as the checker. */
+.document-import { margin-block: 20px 24px; }
+.document-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.document-actions button { min-height: 52px; flex: 1; justify-content: center; padding: 12px 16px; }
+.capture-button { display: inline-flex; align-items: center; gap: 10px; background: var(--forest); color: var(--paper); border: 1px solid var(--forest); border-radius: 7px; font-weight: 650; }
+.capture-button:hover:not(:disabled) { background: var(--forest-hover); }
+.import-help, .paste-hint { color: var(--muted); font-size: var(--text-small); }
+.import-help { margin-top: 10px; }
+.photo-tips { margin-top: 8px; }
+.photo-tips summary, .original-photo summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; cursor: pointer; font-weight: 600; }
+.photo-tips p { font-size: var(--text-small); margin-bottom: 8px; }
+.photo-tips p + p { color: var(--muted); }
+.import-status:empty { display: none; }
+.import-status { margin-top: 16px; font-weight: 600; }
+.import-status p { display: flex; align-items: baseline; gap: 8px; }
+.import-status svg { flex-shrink: 0; }
+.reading-actions { display: grid; gap: 12px; margin-top: 8px; }
+.reading-actions p { font-size: var(--text-small); color: var(--muted); }
+.reading-actions button { justify-self: start; }
+.import-error { color: var(--error); font-size: var(--text-secondary); margin-top: 16px; }
+.import-review { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.import-review-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.import-review-heading h3 { font-size: 22px; scroll-margin-block: 24px; }
+.import-review-heading span { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: var(--text-small); flex-shrink: 0; }
+.import-review > p { font-size: var(--text-secondary); }
+.import-review .import-filename { margin-top: 8px; color: var(--muted); font-size: var(--text-small); overflow-wrap: anywhere; }
+.import-review > label { display: block; margin-top: 20px; margin-bottom: 8px; font-weight: 600; }
+.import-review textarea { width: 100%; min-height: 230px; font-size: 16px; line-height: 1.65; }
+.original-photo { margin-block: 12px; }
+.original-photo img { display: block; width: 100%; height: auto; max-height: 70dvh; object-fit: contain; background: white; }
+.original-photo a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
+.import-mode { border: 0; padding: 0; margin: 20px 0 16px; min-width: 0; }
+.import-mode legend { font-weight: 600; margin-bottom: 8px; }
+.import-mode label, .import-review > .review-confirm { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; cursor: pointer; }
+.import-mode label { align-items: center; }
+.import-mode input, .review-confirm input { flex-shrink: 0; width: 22px; height: 22px; accent-color: var(--forest); margin: 2px 0 0; }
+.import-mode p { color: var(--muted); font-size: var(--text-small); margin-top: 4px; }
+.import-review > .review-confirm { background: var(--sage); padding: 16px; line-height: 1.5; font-weight: 500; border-radius: 7px; }
+.review-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.review-actions .primary-button { white-space: normal; }
+.document-import button:disabled { cursor: default; }
+.bill-textarea:disabled { opacity: .65; }
+@media (max-width: 560px) {
+  .document-actions { gap: 10px; }
+  .document-actions button { flex-basis: 100%; }
+  .import-review-heading { align-items: flex-start; }
+  .review-actions { flex-direction: column; }
+  .review-actions button { width: 100%; justify-content: center; }
+  .field-toolbar { flex-wrap: wrap; }
+  .paste-hint { font-size: var(--text-small); }
+}
+@media print { .document-import { display: none; } }
